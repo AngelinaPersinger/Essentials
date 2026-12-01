@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Final room.ma
-//Last modified: Sat, Nov 21, 2026 09:06:37 PM
+//Last modified: Sat, Nov 21, 2026 09:07:08 PM
 //Codeset: 1252
 requires maya "2027";
 requires -nodeType "polyBoolean" "polyBoolean" "1.1";
@@ -13,24 +13,24 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26200)";
-fileInfo "UUID" "08452137-483F-F8D7-DD0C-3BA2483C66DD";
+fileInfo "UUID" "60010CA0-47D4-2A26-FA67-B2A04F6E0808";
 fileInfo "license" "education";
 createNode transform -s -n "persp";
 	rename -uid "CC5CB355-4638-A551-86F7-72A2349BACDC";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 45.669979532279811 7.9388082787172669 44.945899901857807 ;
-	setAttr ".r" -type "double3" 2.5129727856617139 44.564952319566572 2.9687034582721947e-13 ;
-	setAttr ".rp" -type "double3" 8.8817841970012523e-16 0 -1.4210854715202004e-14 ;
-	setAttr ".rpt" -type "double3" -1.4468078425648698e-14 1.1001051089777198e-14 1.946255550604057e-14 ;
+	setAttr ".t" -type "double3" 45.750381467067093 3.1898680885503032 44.326955653210554 ;
+	setAttr ".r" -type "double3" 6.7012607617643472 45 2.4795134409752131e-13 ;
+	setAttr ".rp" -type "double3" -5.773159728050814e-15 0 -7.1054273576010019e-15 ;
+	setAttr ".rpt" -type "double3" -6.7954842766737733e-15 1.1819534424028609e-14 2.2731661556900375e-14 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "2170C5ED-4546-356B-69A1-1DBAD91518A9";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 65.190605187505753;
+	setAttr ".coi" 65.190605187505952;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
-	setAttr ".tp" -type "double3" -0.031408527488203219 10.797128732311917 -1.4548343413447071 ;
+	setAttr ".tp" -type "double3" -0.031408527488338223 10.797128732312121 -1.4548343413448563 ;
 	setAttr ".hc" -type "string" "viewSet -p %camera";
 createNode transform -s -n "top";
 	rename -uid "FCD6A1CF-4DAD-C241-7F77-51AACABFCAF1";
