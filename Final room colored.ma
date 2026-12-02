@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Final room colored.ma
-//Last modified: Wed, Dec 02, 2026 03:33:10 PM
+//Last modified: Wed, Dec 02, 2026 03:39:16 PM
 //Codeset: 1252
 requires maya "2027";
 requires -nodeType "polyBoolean" "polyBoolean" "1.1";
@@ -13,7 +13,7 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202604221258-70da84b25e";
 fileInfo "osv" "Windows 11 Enterprise v2009 (Build: 26300)";
-fileInfo "UUID" "3E8CF18C-4359-71F4-6C04-AAAA79975859";
+fileInfo "UUID" "B50AA328-42CB-7DC3-AC19-73A192557359";
 fileInfo "license" "education";
 createNode transform -s -n "persp";
 	rename -uid "CC5CB355-4638-A551-86F7-72A2349BACDC";
@@ -204970,7 +204970,7 @@ createNode groupId -n "groupId551";
 	rename -uid "C3F146CF-40ED-6408-6FF4-B5B67EF1151B";
 	setAttr ".ihi" 0;
 createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
-	rename -uid "9F245936-4AE9-0473-9B83-89B810ECE0F2";
+	rename -uid "E65A7EA1-4D9F-64B4-385D-25BF91E2AFA9";
 	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
 	setAttr ".tgi[0].vl" -type "double2" -60.714283301716854 -654.36989269686364 ;
 	setAttr ".tgi[0].vh" -type "double2" 234.52380020467098 281.75085988436609 ;
